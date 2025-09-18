@@ -1,0 +1,12 @@
+{%extends "base.html" %}
+
+{% block title %}New Post{% endblock %}
+
+{% block body %}
+    <form method="post" action="" enctype="multipart/form-data" class="col-sm-4 offset-4 py-5 my-5 bg-dark text-white px-5 border rounded shadow">
+        <h2>Upload an image!</h2>
+        {% csrf_token %}
+        {{ form.as_p }}
+        <button type="submit" class="btn btn-lg btn-success">Submit</button>
+
+{% endblock %}

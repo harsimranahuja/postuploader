@@ -1,0 +1,12 @@
+{%extends "base.html" %}
+
+{% block title %}Post Detail{% endblock %}
+
+{% block body %}
+    <h1>Post Details</h1>
+    
+    {{ object.text }}
+    <h3>Image:</h3>
+        <img src="{{ object.image.url }}" class="img-fluid rounded" alt="Post Image">
+
+{% endblock %}
